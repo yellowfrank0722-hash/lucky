@@ -1,0 +1,14 @@
+name: FarmersDelightPaper
+version: 0.4.0-alpha
+main: com.farmersdelight.paper.FarmersDelightPlugin
+api-version: '26.4.1'
+author: Community Project
+description: Standalone Paper farming and cooking gameplay inspired by Farmer's Delight.
+commands:
+  fd:
+    description: Farmer's Delight menu and commands
+    usage: /fd menu
+permissions:
+  farmersdelight.admin:
+    description: Allows giving plugin items
+    default: op
